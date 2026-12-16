@@ -130,7 +130,7 @@ end
 From the folder containing the shapefile and both files:
 
 ```bash
-docker run -it --rm -v "$PWD":/data -w /data \
+docker run -it --rm -v "${PWD}:/data" -w /data \
   ghcr.io/systemed/tilemaker:master \
   --output /data/worldocean.mbtiles \
   --config /data/config-ocean.json \
