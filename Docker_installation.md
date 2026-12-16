@@ -10,6 +10,10 @@ Just download [Docker Desktop](https://www.docker.com/products/docker-desktop/) 
 
 ## Linux (Ubuntu/Debian)
 
+[Official guide](https://docs.docker.com/engine/install/debian/)
+
+### Offline
+
 Tested on [Complete](https://www.debian.org/CD/) version of Debian 13.2.0 "Trixie"
 
 First of all you need to select correct codename of your system on docker packages website:
